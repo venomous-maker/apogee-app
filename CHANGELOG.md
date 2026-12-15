@@ -6,6 +6,8 @@ compiler versions it builds with.
 
 ## Unreleased
 
+## 0.4.1 (2026-12-15)
+
 - Dependencies moved to their new releases: apogee-framework 0.7.0.
 
 ## 0.4.0 (2026-12-15)
