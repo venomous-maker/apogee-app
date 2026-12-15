@@ -1,5 +1,5 @@
 # grav.lock: exact commits of the installed dependencies (generated; commit this file)
-apogee-framework = { source = "github.com/venomous-maker/apogee-framework", version = "v0.7.0", commit = "bc7e9450a6ff3e16e0633940e3759bc3f4228604" }
+apogee-framework = { source = "github.com/venomous-maker/apogee-framework", version = "v0.7.1", commit = "e201f5660433a77e61262b27dfebd5a456ee8456" }
 apogee-support = { source = "github.com/venomous-maker/apogee-support", version = "v0.2.1", commit = "f50919992a58fa5effdd8996d63e571acb0d5c87" }
 apogee-container = { source = "github.com/venomous-maker/apogee-container", version = "v0.2.1", commit = "3f1b948d5a2be9d90b5487122685557ebd42fbb1" }
 apogee-config = { source = "github.com/venomous-maker/apogee-config", version = "v0.2.1", commit = "cec53725ee7352547b354ed5bfd6338faa963899" }
@@ -28,9 +28,9 @@ apogee-crypt = { source = "github.com/venomous-maker/apogee-crypt", version = "v
 apogee-storage = { source = "github.com/venomous-maker/apogee-storage", version = "v0.2.4", commit = "69897a21520935d09bf2f339b1f0ab918b764900" }
 apogee-queue-dashboard = { source = "github.com/venomous-maker/apogee-queue-dashboard", version = "v0.3.4", commit = "091889a18e3885f59600126e91790908ffed3e11" }
 apogee-testing = { source = "github.com/venomous-maker/apogee-testing", version = "v0.1.2", commit = "d816dee4281c2a3d9671bdad8a13524603ba467f" }
-apogee-http-client = { source = "github.com/venomous-maker/apogee-http-client", version = "v0.3.0", commit = "abb402010eb9448aeeaa58228ba00d09e0d293f4" }
+apogee-http-client = { source = "github.com/venomous-maker/apogee-http-client", version = "v0.3.1", commit = "3baa6005b85ed5b194f82b5c92d516614e06bb04" }
 apogee-pennant = { source = "github.com/venomous-maker/apogee-pennant", version = "v0.2.4", commit = "2000eeb3cb65d61064f66ea5099520f6efaf8c93" }
-apogee-scout = { source = "github.com/venomous-maker/apogee-scout", version = "v0.2.4", commit = "4875dcc34c3c29e89f146af0e410dd29a1359dae" }
+apogee-scout = { source = "github.com/venomous-maker/apogee-scout", version = "v0.2.5", commit = "318c8a4ae7d5fc10b6523bec18af61efab8f292b" }
 apogee-telescope = { source = "github.com/venomous-maker/apogee-telescope", version = "v0.3.1", commit = "02fbf3e17b3f44a4eeffdf292029874ee1baf440" }
 apogee-pulse = { source = "github.com/venomous-maker/apogee-pulse", version = "v0.2.4", commit = "34ba40bb3acb51620b996b284082a95a2ada52c3" }
-apogee-socialite = { source = "github.com/venomous-maker/apogee-socialite", version = "v0.2.4", commit = "3cb8b86ea39a6761b177d6f6ddd0be7b4475b04d" }
+apogee-socialite = { source = "github.com/venomous-maker/apogee-socialite", version = "v0.2.5", commit = "1e4191ea43ccee2119f3a94c040be25a6bfbee5d" }
