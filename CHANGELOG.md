@@ -6,6 +6,11 @@ compiler versions it builds with.
 
 ## Unreleased
 
+## 0.4.2 (2026-12-15)
+
+- Dependencies moved to their new releases: apogee-framework 0.7.1. A POST that timed out over a reused
+  connection could be sent twice; it no longer can.
+
 ## 0.4.1 (2026-12-15)
 
 - Dependencies moved to their new releases: apogee-framework 0.7.0.
