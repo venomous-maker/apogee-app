@@ -42,7 +42,7 @@ namespace app {
             r.get::<ApiProductController>("/stats", "stats").middleware(["can:view-reports"]).name("stats")
             r.post::<OrderController>("/orders", "store").name("orders.store")
             r.get("/notifications", fn(req: Request) -> Response {
-                let inbox = req.make::<NotificationSender>().store.forNotifiable((req.user as User).notifiableKey())
+                let inbox = (req.user as User).notifications().all()
                 let list = new Array<any>()
                 for (n in inbox) { list.push({"type": n.type, "data": n.data, "read": n.isRead()} as any) }
                 return Response.json({"data": list})

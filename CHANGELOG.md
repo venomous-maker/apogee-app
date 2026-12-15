@@ -6,6 +6,9 @@ compiler versions it builds with.
 
 ## Unreleased
 
+- `/api/notifications` reads the user's inbox with `user.notifications()`
+  (notifications now come from apogee-notifications, through the framework).
+
 ## 0.3.5 (2026-12-09)
 
 - Needs grav 1.15.0 or later: with 1.14, the standard library's `Pool` and
