@@ -4,4 +4,4 @@ grav = ">=1.18.1"
 paths = ["app"]
 
 [dependencies]
-apogee-framework = "github.com/venomous-maker/apogee-framework@v0.6.0"
+apogee-framework = "github.com/venomous-maker/apogee-framework@v0.7.0"
