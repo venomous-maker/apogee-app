@@ -6,6 +6,8 @@ compiler versions it builds with.
 
 ## Unreleased
 
+- Dependencies moved to their new releases: apogee-framework 0.7.0.
+
 ## 0.4.0 (2026-12-15)
 
 - Needs grav 1.18.1 or later; uses apogee-framework 0.6.0.
