@@ -6,6 +6,7 @@ compiler versions it builds with.
 
 ## Unreleased
 
+- Needs grav 1.18.1 or later; uses apogee-framework 0.6.0.
 - `/api/notifications` reads the user's inbox with `user.notifications()`
   (notifications now come from apogee-notifications, through the framework).
 
