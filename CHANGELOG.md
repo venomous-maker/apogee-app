@@ -6,6 +6,8 @@ compiler versions it builds with.
 
 ## Unreleased
 
+- apogee-framework 0.7.2: rate limits count each route on its own.
+
 ## 0.4.2 (2026-12-15)
 
 - Dependencies moved to their new releases: apogee-framework 0.7.1. A POST that timed out over a reused
