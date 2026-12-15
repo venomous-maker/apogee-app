@@ -6,6 +6,8 @@ compiler versions it builds with.
 
 ## Unreleased
 
+## 0.4.3 (2026-12-15)
+
 - apogee-framework 0.7.2: rate limits count each route on its own.
 
 ## 0.4.2 (2026-12-15)
