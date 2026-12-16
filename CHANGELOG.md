@@ -6,6 +6,9 @@ compiler versions it builds with.
 
 ## Unreleased
 
+- apogee-framework 0.7.3: Telescope no longer writes through the main thread's
+  SQLite connection, which could crash `migrate` on a new database.
+
 ## 0.4.3 (2026-12-15)
 
 - apogee-framework 0.7.2: rate limits count each route on its own.
