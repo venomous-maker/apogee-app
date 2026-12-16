@@ -1,5 +1,5 @@
 # grav.lock: exact commits of the installed dependencies (generated; commit this file)
-apogee-framework = { source = "github.com/venomous-maker/apogee-framework", version = "v0.7.2", commit = "ba89064b7b1c120961db8e1ec22fdaa84fb8d42c" }
+apogee-framework = { source = "github.com/venomous-maker/apogee-framework", version = "v0.7.3", commit = "e8f8478bcc65c8e7793793e205cc46bea17b0e5e" }
 apogee-support = { source = "github.com/venomous-maker/apogee-support", version = "v0.2.1", commit = "f50919992a58fa5effdd8996d63e571acb0d5c87" }
 apogee-container = { source = "github.com/venomous-maker/apogee-container", version = "v0.2.1", commit = "3f1b948d5a2be9d90b5487122685557ebd42fbb1" }
 apogee-config = { source = "github.com/venomous-maker/apogee-config", version = "v0.2.1", commit = "cec53725ee7352547b354ed5bfd6338faa963899" }
