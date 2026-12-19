@@ -6,6 +6,11 @@ compiler versions it builds with.
 
 ## Unreleased
 
+- apogee-framework 0.8.0, with the fixes to the issues reported by @Steiner-254.
+- The order mail escapes product names (`MailText.escape`): its Markdown is the app's
+  own, what goes into it is not.
+- Build it with grav 1.21.1, not 1.21.0: built with that one, it crashes at start.
+
 ## 0.4.4 (2026-12-16)
 
 - apogee-framework 0.7.3: Telescope no longer writes through the main thread's

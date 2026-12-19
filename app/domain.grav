@@ -173,7 +173,7 @@ namespace app {
             let rows = new StringBuilder();
             for (item in order.items().get()) {
                 let p = Product.find(item.productId);
-                rows.append("| " + p.name + " | ${item.quantity} | " + Number.currency((item.price as double) / 100.0, "KES") + " |\n");
+                rows.append("| " + MailText.escape(p.name) + " | ${item.quantity} | " + Number.currency((item.price as double) / 100.0, "KES") + " |\n");
             }
             self.subject("Order " + order.number + " confirmed")
                 .markdown("# Thanks for your order!\n\nOrder **" + order.number + "**, placed " + order.placedAt().format("l, jS F Y \\a\\t g:i A") + ".\n\n" +
