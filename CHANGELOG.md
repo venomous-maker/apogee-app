@@ -6,6 +6,8 @@ compiler versions it builds with.
 
 ## Unreleased
 
+## 0.4.5 (2026-12-19)
+
 - apogee-framework 0.8.0, with the fixes to the issues reported by @Steiner-254.
 - The order mail escapes product names (`MailText.escape`): its Markdown is the app's
   own, what goes into it is not.
