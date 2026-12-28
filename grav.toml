@@ -1,7 +1,7 @@
 name = "apogee-app"
 main = "src/main.grav"
-grav = ">=1.18.1"
+grav = ">=1.24.0"
 paths = ["app"]
 
 [dependencies]
-apogee-framework = "github.com/venomous-maker/apogee-framework@v0.8.0"
+apogee-framework = "github.com/venomous-maker/apogee-framework@v0.9.0"
