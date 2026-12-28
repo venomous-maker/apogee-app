@@ -4,6 +4,6 @@ import "std"
 import "../app/all.grav"
 use app.*
 
-fn main() {
-    Process.exit(createApp(".").run(Process.args()))
+fn main(args: Array<string>) -> int {
+    return createApp(".").run(args)
 }
