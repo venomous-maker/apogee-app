@@ -6,6 +6,10 @@ compiler versions it builds with.
 
 ## Unreleased
 
+Needs grav 1.24.0 or later.
+
+- `main` takes the arguments and returns the exit code: `fn main(args: Array<string>) -> int`.
+
 ## 0.4.5 (2026-12-19)
 
 - apogee-framework 0.8.0, with the fixes to the issues reported by @Steiner-254.
