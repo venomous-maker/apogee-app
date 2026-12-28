@@ -6,6 +6,12 @@ compiler versions it builds with.
 
 ## Unreleased
 
+Needs grav 1.24.0 or later.
+
+- `main` takes the arguments and returns the exit code: `fn main(args: Array<string>) -> int`.
+- `bootstrap/app.grav` lists its providers and seeders one after the other, with no casts:
+  `.withSeeders(new DatabaseSeeder(), new UserSeeder(), new ProductSeeder())` (apogee-framework 0.9.0).
+
 ## 0.4.5 (2026-12-19)
 
 - apogee-framework 0.8.0, with the fixes to the issues reported by @Steiner-254.
