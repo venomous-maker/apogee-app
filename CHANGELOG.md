@@ -6,6 +6,8 @@ compiler versions it builds with.
 
 ## Unreleased
 
+## 0.5.0 (2026-12-29)
+
 Needs grav 1.24.0 or later.
 
 - `main` takes the arguments and returns the exit code: `fn main(args: Array<string>) -> int`.
