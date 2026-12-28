@@ -12,7 +12,7 @@ namespace app {
 
     fn createApp(basePath: string = ".") -> Application {
         return Application.configure(basePath)
-            .withProviders([new AppServiceProvider() as ServiceProvider])
+            .withProviders(new AppServiceProvider())
             .withRouting(fn(r: Router) { webRoutes(r) }, fn(r: Router) { apiRoutes(r) })
             .withMiddleware(fn(m: MiddlewareSetup) {
             m.alias("timed", m.app.make::<TimeRequests>())
@@ -36,7 +36,7 @@ namespace app {
             }).describe("Say hello")
         })
             .withMigrations(migrations())
-            .withSeeders([new DatabaseSeeder() as Seeder, new UserSeeder(), new ProductSeeder()])
+            .withSeeders(new DatabaseSeeder(), new UserSeeder(), new ProductSeeder())
             .create()
     }
 }
