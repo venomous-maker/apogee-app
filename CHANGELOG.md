@@ -6,6 +6,10 @@ compiler versions it builds with.
 
 ## Unreleased
 
+### Security
+
+- Uses apogee-framework 0.9.1, so its apps get the sign-in fix below.
+
 ## 0.5.0 (2026-12-29)
 
 Needs grav 1.24.0 or later.
