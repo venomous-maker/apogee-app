@@ -6,6 +6,8 @@ compiler versions it builds with.
 
 ## Unreleased
 
+## 0.5.1 (2026-12-29)
+
 ### Security
 
 - Uses apogee-framework 0.9.1, so its apps get the sign-in fix below.
