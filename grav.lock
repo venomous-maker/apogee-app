@@ -1,5 +1,5 @@
 # grav.lock: exact commits of the installed dependencies (generated; commit this file)
-apogee-framework = { source = "github.com/venomous-maker/apogee-framework", version = "v0.9.0", commit = "00c646a275ba6e608b82405a79875aa10aba3d6c" }
+apogee-framework = { source = "github.com/venomous-maker/apogee-framework", version = "v0.9.1", commit = "c2449ed97819ab24b772870d94934b4a4c04c503" }
 apogee-support = { source = "github.com/venomous-maker/apogee-support", version = "v0.3.0", commit = "596cdc82361771e13d4ed92446e324f6d7c9b34e" }
 apogee-container = { source = "github.com/venomous-maker/apogee-container", version = "v0.3.0", commit = "5b19d867be18c13507997a4942d7c330fb436877" }
 apogee-config = { source = "github.com/venomous-maker/apogee-config", version = "v0.3.0", commit = "cd5efcf9981a84410003d70e3a775f6cc7283ec1" }
@@ -10,7 +10,7 @@ apogee-validation = { source = "github.com/venomous-maker/apogee-validation", ve
 apogee-session = { source = "github.com/venomous-maker/apogee-session", version = "v0.3.0", commit = "21e573cff96e03007df0c61c5aa3a7094b6c1624" }
 grav-redis = { source = "github.com/venomous-maker/grav-redis", version = "v0.4.0", commit = "b9604ad883e90884dc7ace6ea919633643be7856" }
 apogee-view = { source = "github.com/venomous-maker/apogee-view", version = "v0.4.0", commit = "fc7eb3593d79183887b365a4a9bea4d6c4f705da" }
-apogee-auth = { source = "github.com/venomous-maker/apogee-auth", version = "v0.3.0", commit = "7802a3720d574724f479178312e866968ed3efcc" }
+apogee-auth = { source = "github.com/venomous-maker/apogee-auth", version = "v0.3.1", commit = "23efd19f5aca673a8839c508c58f410b1a7a5a54" }
 apogee-queue = { source = "github.com/venomous-maker/apogee-queue", version = "v0.5.0", commit = "e63e09b70de646195f8202d0f100fc1ec072085d" }
 grav-cache = { source = "github.com/venomous-maker/grav-cache", version = "v0.3.0", commit = "1f08d6b8c3d403ae9634e285f711e1d58d04c4e2" }
 grav-orbit = { source = "github.com/venomous-maker/grav-orbit", version = "v0.5.0", commit = "7e0f18a7ec51c2e4be66f4c40c8d1bb6b49662d0" }
@@ -20,7 +20,7 @@ apogee-scheduler = { source = "github.com/venomous-maker/apogee-scheduler", vers
 apogee-mail = { source = "github.com/venomous-maker/apogee-mail", version = "v0.6.0", commit = "1daa93b4fea940d7a2b6f506dd35d6e561925897" }
 apogee-notifications = { source = "github.com/venomous-maker/apogee-notifications", version = "v0.3.0", commit = "1d2c373a86e78d466c508081a1a2f668fbc45006" }
 apogee-broadcast = { source = "github.com/venomous-maker/apogee-broadcast", version = "v0.3.0", commit = "cba6c5f9557866ed140c4979593f0fe4840c65a7" }
-apogee-package = { source = "github.com/venomous-maker/apogee-package", version = "v0.2.0", commit = "892a46e601985f4377a77e0104bca85d0f5d5453" }
+apogee-package = { source = "github.com/venomous-maker/apogee-package", version = "v0.2.1", commit = "efc98327966eb359f92ff701680e454c36d087c6" }
 grav-logger = { source = "github.com/venomous-maker/grav-logger", version = "v0.3.0", commit = "3739a0408fc4b5c0bf00ae989498d38ca3d8d90f" }
 apogee-sockets = { source = "github.com/venomous-maker/apogee-sockets", version = "v0.3.0", commit = "ba3587736022bfa14a23b2a415ffc4937958af1a" }
 apogee-lang = { source = "github.com/venomous-maker/apogee-lang", version = "v0.3.0", commit = "c7dbc7d178737bfa729aa156253bb0343b9e7bec" }
